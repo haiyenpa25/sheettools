@@ -1,0 +1,10 @@
+﻿node_modules/
+vendor/
+dist/
+build/
+*.lock
+package-lock.json
+composer.lock
+*.log
+*.sql
+.env
